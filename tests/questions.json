@@ -1,0 +1,122 @@
+[
+  {
+    "question": "What is the purpose of the SafeCartridge Document Security Guide?",
+    "source": "SafeCartridge_Test_Document.pdf p.1"
+  },
+  {
+    "question": "What type of PDF does the initial prototype accept?",
+    "source": "SafeCartridge_Test_Document.pdf p.1"
+  },
+  {
+    "question": "Why may ordinary text extraction return empty results from a scanned PDF?",
+    "source": "SafeCartridge_Test_Document.pdf p.1"
+  },
+  {
+    "question": "Where should a document be placed before processing?",
+    "source": "SafeCartridge_Test_Document.pdf p.1"
+  },
+  {
+    "question": "What should the developer verify before processing a document?",
+    "source": "SafeCartridge_Test_Document.pdf p.1"
+  },
+  {
+    "question": "How does the PDF reader extract text?",
+    "source": "SafeCartridge_Test_Document.pdf p.1"
+  },
+  {
+    "question": "What are chunks in the document processing workflow?",
+    "source": "SafeCartridge_Test_Document.pdf p.1"
+  },
+  {
+    "question": "What is the target chunk size in the Week 1 prototype?",
+    "source": "SafeCartridge_Test_Document.pdf p.1"
+  },
+  {
+    "question": "How many characters of overlap are used between adjacent chunks?",
+    "source": "SafeCartridge_Test_Document.pdf p.1"
+  },
+  {
+    "question": "Why is overlap used during chunking?",
+    "source": "SafeCartridge_Test_Document.pdf p.1"
+  },
+  {
+    "question": "What is the minimum chunk length condition?",
+    "source": "SafeCartridge_Test_Document.pdf p.1"
+  },
+  {
+    "question": "Which embedding model is used in the prototype?",
+    "source": "SafeCartridge_Test_Document.pdf p.1"
+  },
+  {
+    "question": "What does an embedding model convert text chunks into?",
+    "source": "SafeCartridge_Test_Document.pdf p.1"
+  },
+  {
+    "question": "What happens to the embedding vectors before they are added to FAISS?",
+    "source": "SafeCartridge_Test_Document.pdf p.1"
+  },
+  {
+    "question": "Which library is used for vector search?",
+    "source": "SafeCartridge_Test_Document.pdf p.1"
+  },
+  {
+    "question": "Which type of index does the prototype use?",
+    "source": "SafeCartridge_Test_Document.pdf p.1"
+  },
+  {
+    "question": "How many chunks are retrieved by default?",
+    "source": "SafeCartridge_Test_Document.pdf p.1"
+  },
+  {
+    "question": "What happens to the retrieved chunks?",
+    "source": "SafeCartridge_Test_Document.pdf p.1"
+  },
+  {
+    "question": "Which local language model is used?",
+    "source": "SafeCartridge_Test_Document.pdf p.1"
+  },
+  {
+    "question": "In which format is the local language model used?",
+    "source": "SafeCartridge_Test_Document.pdf p.1"
+  },
+  {
+    "question": "What instruction does the system give to the language model?",
+    "source": "SafeCartridge_Test_Document.pdf p.1"
+  },
+  {
+    "question": "What should the system say if the answer is absent from the context?",
+    "source": "SafeCartridge_Test_Document.pdf p.1"
+  },
+  {
+    "question": "What is the maximum generated answer length?",
+    "source": "SafeCartridge_Test_Document.pdf p.1"
+  },
+  {
+    "question": "What source information does the prototype display?",
+    "source": "SafeCartridge_Test_Document.pdf p.1"
+  },
+  {
+    "question": "Does the prototype guarantee that every answer will be correct?",
+    "source": "SafeCartridge_Test_Document.pdf p.2"
+  },
+  {
+    "question": "What factors affect retrieval quality?",
+    "source": "SafeCartridge_Test_Document.pdf p.2"
+  },
+  {
+    "question": "What is required to process scanned PDFs using this basic workflow?",
+    "source": "SafeCartridge_Test_Document.pdf p.2"
+  },
+  {
+    "question": "What is the capital of Japan?",
+    "source": null
+  },
+  {
+    "question": "Who is the CEO of Microsoft?",
+    "source": null
+  },
+  {
+    "question": "What is the population of India?",
+    "source": null
+  }
+]
